@@ -1,0 +1,10 @@
+﻿I'm sorry, but errors were detected in your script. Please correct the
+errors listed below, and try again.
+
+
+File "game/script.rpy", line 3: expected statement.
+    lu: "hello, welcome to the game!."
+      ^
+
+Ren'Py Version: Ren'Py 8.6.2.26112614
+Sun Dec 27 10:11:31 2026
